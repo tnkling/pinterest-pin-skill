@@ -12,7 +12,7 @@
 
 Prioritize destination match, then evidence from relevant queries, then distinct coverage. A specific use case can be more useful than a generic high-interest phrase. Put the clearest expression in the title and add context in the description. Avoid repeating the same phrase across every field. Alt text is for accessibility.
 
-A search phrase is an idea about intent. A board is a collection. A related topic is a choice in Pinterest's editor. Keep these separate. For example, a search for “small entryway key storage” could fit an existing board called “Apartment Entryways” and a possible topic like “Home organization.” Check the actual menu when available. Do not force Etsy's tag count onto Pins.
+A search phrase is an idea about intent. A board is a collection. A related topic is a choice in Pinterest's editor. Keep these separate. For example, a search for “small entryway key storage” could fit an existing board called “Apartment Entryways” and a possible topic like “Home organization.” Check the actual menu when available. Avoid arbitrary tag quotas.
 
 ## Plan timing only when relevant
 

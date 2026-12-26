@@ -1,6 +1,6 @@
 # Pinterest Pin Skill
 
-Turn a product page, photo, Etsy listing or article into Pinterest Pins for different search intents. Get titles, descriptions, on-image text, visual briefs, board suggestions and a way to measure which ideas drive visits or saves.
+Turn a product page, photo, recipe or article into Pinterest Pins for different search intents. Get titles, descriptions, on-image text, visual briefs, board suggestions and a way to measure which ideas drive visits or saves.
 
 **[Download for Claude](https://github.com/tnkling/pinterest-pin-skill/releases/latest/download/pinterest-pin-skill.zip)** · **[Download for Gemini Apps](https://github.com/tnkling/pinterest-pin-skill/releases/latest/download/pinterest-pin-skill-gemini.zip)** · [Install in a coding agent](#coding-agents)
 
@@ -51,11 +51,9 @@ Start a new session. Ask for the skill by name, use `$pinterest-pin-skill` in Co
 
 ## Try it
 
-- **From Etsy** — “Use Pinterest Pin Skill with this listing and photos. Research US search language, propose five Pins for different shoppers and recommend the first one to test for shop visits.”
+- **From a product page** — “Use Pinterest Pin Skill with this listing and photos. Research US search language, propose five Pins for different shoppers and recommend the first one to test for shop visits.”
 - **From an article** — “Turn this balcony garden article into three save-worthy Pins. Give me a different visual and board for each. Stick to the plants in the article.”
 - **From analytics** — “Compare these Pins over their first 30 days. Which led to more outbound clicks per impression? What should I test next?”
-
-The [Etsy Listing Skill](https://github.com/tnkling/etsy-listing-skill) is optional. Paste its draft or provide a listing URL. The two skills do not share account access or automatically transfer data.
 
 ## What runs
 
