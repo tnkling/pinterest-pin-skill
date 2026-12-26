@@ -1,0 +1,13 @@
+# Pin fields and creative review
+
+Use the specific creation surface and format. These defaults are for standard organic image drafts. Paid campaigns, catalogs, videos and third-party schedulers can have different rules.
+
+- [Create a Pin](https://help.pinterest.com/en/article/create-a-pin-from-an-image-or-video) covers the destination, board and up to 10 related topics when available. Select only relevant suggestions. Keep the link in its own field. Verify any proposed URL against the offer when possible. Flag an inaccessible, sold-out or mismatched destination. Avoid disguised redirects.
+- [Creative best practices](https://business.pinterest.com/creative-best-practices/) and [ad specifications](https://help.pinterest.com/en/business/article/pinterest-product-specs) inform the default composition. Start with a vertical 2:3 layout such as 1000 × 1500 px. Use the product or outcome as the focal point, with legible type and enough contrast. Keep key details away from edges and interface controls. Check a small preview. Do not stretch a horizontal photo or crop away the feature being promised.
+- The checker uses an editorial target of at most 100 title characters and 500 description characters for portability. Pinterest's standard image ad guide allows 800 description characters. Treat length warnings as review prompts and check the actual editor. Never claim an advertising limit is universal for organic Pins.
+- [Alternative text](https://help.pinterest.com/en/business/article/add-alternative-text-to-your-pins) supports up to 500 characters for supported Pins. State the important visual information in reading order, including text needed for understanding. Avoid hashtags, keyword lists and details inferred from the product page. For video, also plan captions for speech.
+- [Community guidelines](https://policy.pinterest.com/en/community-guidelines) cover deceptive links, misleading content and spam. Avoid flooding boards with near-identical Pins. Use original or authorized material. Check current disclosure rules for paid, gifted or affiliate content if applicable.
+
+## Running the checker
+
+Only include fields to review. Supported fields are title, description, overlay, alt_text, board, url and topics (a list of strings). Use the same language and actual text as the final draft. Standard output contains character counts, errors and review notes. A nonzero exit indicates invalid input or field errors. Lengths use Unicode code points and may differ from an editor's count. URL checks are syntactic only. A repeated link can be appropriate for genuinely different ideas. Compare their intent and visuals manually.

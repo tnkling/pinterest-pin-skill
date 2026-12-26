@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pinterest Pin Skill"
+  short_description: "Research, write and audit Pinterest Pins"
+  default_prompt: "Use $pinterest-pin-skill to turn my product page into five distinct Pinterest Pin concepts with copy, search terms and image briefs."
